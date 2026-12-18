@@ -1,0 +1,191 @@
+html {
+    min-height: 100%;
+    background: linear-gradient(135deg, #dbeafe 0%, #e0f7f1 100%);
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+.menu {
+    background: linear-gradient(90deg, #1e3a8a, #2563eb);
+    padding: 12px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.menu h2 {
+    display: inline;
+    color: white;
+    margin-right: 40px;
+    font-size: 22px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.menu a.activo {
+    background-color: white;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+.contenido {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+h1 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 5px;
+}
+
+form {
+    background-color: white;
+    padding: 20px 25px;
+    width: 420px;
+    border-radius: 10px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-top: 0;
+    color: #1e3a8a;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #374151;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #f8fafc;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2563eb;
+    background-color: white;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.boton {
+    display: inline-block;
+    background-color: #16a34a;    color: white;
+    padding: 9px 20px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #15803d;
+}
+
+.boton.gris {
+    background-color: #94a3b8;}
+
+.boton.gris:hover {
+    background-color: #64748b;
+}
+
+.btnEditar, .btnEliminar {
+    border: none;
+    border-radius: 5px;
+    padding: 6px 12px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btnEditar {
+    background-color: #3b82f6;}
+
+.btnEditar:hover {
+    background-color: #2563eb;
+}
+
+.btnEliminar {
+    background-color: #ef4444;}
+
+.btnEliminar:hover {
+    background-color: #dc2626;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background-color: #1e40af;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f6ff;
+}
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+.alerta {
+    padding: 10px 15px;
+    width: 420px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    margin: 0 0 15px 0;
+}
+
+.exito {
+    background-color: #dcfce7;
+    color: #166534;
+    border-left: 5px solid #16a34a;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border-left: 5px solid #ef4444;
+}
